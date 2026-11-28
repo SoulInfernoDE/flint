@@ -23,7 +23,7 @@
     "@overlay/sdk": "0.1.0"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "7.3.1",
+    "@sveltejs/vite-plugin-svelte": "7.3.2",
     "@tsconfig/svelte": "5.0.8",
     "@types/node": "26.6.5",
     "prettier": "3.9.10",

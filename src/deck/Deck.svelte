@@ -45,9 +45,9 @@
     <header bind:this={header}>
       <img class="logo" src="./icon.svg" alt="" />
       <span class="title">{deck.name ?? t('deck-loaner')}</span>
-      <span class="left" title={t('deck-in-deck-title')}
-        >{t('deck-in-deck', { count: deck.inDeck })}</span
-      >
+      <span class="left" title={t('deck-in-deck-title')}>
+        {t('deck-in-deck', { count: deck.inDeck })}
+      </span>
     </header>
     {#if !deck.listed}
       <p class="note">{t('deck-unlisted')}</p>

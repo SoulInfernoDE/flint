@@ -138,19 +138,19 @@
             <span class="name">{origin(card)}</span>
           {/if}
           {#if card.enchantedBy.length > 0}
-            <span class="enchanted" title={enchantedTitle(card)}
-              >✦{card.enchantedBy.length > 1 ? card.enchantedBy.length : ''}</span
-            >
+            <span class="enchanted" title={enchantedTitle(card)}>
+              ✦{card.enchantedBy.length > 1 ? card.enchantedBy.length : ''}
+            </span>
           {/if}
           {#if card.createdBy}
-            <span class="created" title={t('opp-created-by', { card: name(card.createdBy) })}
-              >★</span
-            >
+            <span class="created" title={t('opp-created-by', { card: name(card.createdBy) })}>
+              ★
+            </span>
           {/if}
           {#if card.prepared}
-            <span class="prepared" class:past={!card.prepared.active} title={preparedTitle(card)}
-              >−{card.prepared.discount}</span
-            >
+            <span class="prepared" class:past={!card.prepared.active} title={preparedTitle(card)}>
+              −{card.prepared.discount}
+            </span>
           {/if}
           {#if preparedHint(card)}
             <span class="maybe">{preparedHint(card)}</span>

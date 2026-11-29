@@ -75,8 +75,10 @@
           class:current={bg.tier === tier}
           class:open={open === tier}
           title={t('bg-tavern', { tier })}
-          onclick={() => (open = open === tier ? null : tier)}>{tier}</button
+          onclick={() => (open = open === tier ? null : tier)}
         >
+          {tier}
+        </button>
       {/each}
     </nav>
 
@@ -92,8 +94,9 @@
                 class="mechanic"
                 class:on={mechanic === m}
                 onclick={() => (mechanic = mechanic === m ? null : m)}
-                >{t('bg-mechanic', { mechanic: m })}</button
               >
+                {t('bg-mechanic', { mechanic: m })}
+              </button>
             {/each}
           </div>
         {/if}

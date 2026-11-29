@@ -43,9 +43,9 @@
       </p>
       <div class="places">
         {#each sessionList as game (game.seed)}
-          <span class="place-chip" class:win={win(game)} class:first={game.place === 1}
-            >{game.place}</span
-          >
+          <span class="place-chip" class:win={win(game)} class:first={game.place === 1}>
+            {game.place}
+          </span>
         {/each}
       </div>
     {/if}
@@ -83,9 +83,9 @@
                 <span>{cardName(game.heroCardId)}</span>
               </td>
               <td>
-                <span class="place-chip" class:win={win(game)} class:first={game.place === 1}
-                  >{game.place}</span
-                >
+                <span class="place-chip" class:win={win(game)} class:first={game.place === 1}>
+                  {game.place}
+                </span>
               </td>
               <td>{game.tier}</td>
               <td class="tribes">

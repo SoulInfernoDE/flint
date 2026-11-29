@@ -33,22 +33,22 @@
       <span class="timer" title={t('counter-turn-title')}>⏱ {clock(now - startedAt)}</span>
     {/if}
     {#if counters.nextFatigue !== null}
-      <span class="warn" title={t('counter-fatigue-title')}
-        >{t('counter-fatigue', { damage: counters.nextFatigue })}</span
-      >
+      <span class="warn" title={t('counter-fatigue-title')}>
+        {t('counter-fatigue', { damage: counters.nextFatigue })}
+      </span>
     {/if}
     {#if counters.corpses !== null}
-      <span title={t('counter-corpses-title')}
-        >{t('counter-corpses', { count: counters.corpses })}</span
-      >
+      <span title={t('counter-corpses-title')}>
+        {t('counter-corpses', { count: counters.corpses })}
+      </span>
     {/if}
     {#if counters.spellsPlayed > 0}
       <span>{t('counter-spells', { count: counters.spellsPlayed })}</span>
     {/if}
     {#if counters.spellSchools.length > 0}
-      <span title={schools(counters.spellSchools)}
-        >{t('counter-schools', { count: counters.spellSchools.length })}</span
-      >
+      <span title={schools(counters.spellSchools)}>
+        {t('counter-schools', { count: counters.spellSchools.length })}
+      </span>
     {/if}
   </div>
 {/if}

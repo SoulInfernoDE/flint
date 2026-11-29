@@ -55,9 +55,9 @@
           <span class="tribe">{t('bg-tribe', { tribe })}</span>
         {/each}
         {#if flint.tribes.unknown > 0}
-          <span class="tribe unknown"
-            >{t('bg-tribes-unknown', { count: flint.tribes.unknown })}</span
-          >
+          <span class="tribe unknown">
+            {t('bg-tribes-unknown', { count: flint.tribes.unknown })}
+          </span>
         {/if}
         {#each flint.tribes.banned as tribe (tribe)}
           <span class="tribe banned" title={t('bg-tribe-banned')}>{t('bg-tribe', { tribe })}</span>
@@ -99,9 +99,9 @@
           <span class="name">{cardName(hero.cardId)}</span>
           <span class="tier" title={t('bg-tavern', { tier: hero.tier })}>{hero.tier}</span>
           <span class="health">
-            {hero.dead ? t('bg-dead') : hero.health}{#if hero.armor > 0 && !hero.dead}<small
-                >+{hero.armor}</small
-              >{/if}
+            {hero.dead ? t('bg-dead') : hero.health}{#if hero.armor > 0 && !hero.dead}<small>
+                +{hero.armor}
+              </small>{/if}
           </span>
           {#if hero.friendly}
             <span class="tag you">{t('bg-you')}</span>
@@ -165,8 +165,10 @@
             <span
               class="place-chip"
               class:win={game.place <= (game.duos ? 2 : 4)}
-              class:first={game.place === 1}>{game.place}</span
+              class:first={game.place === 1}
             >
+              {game.place}
+            </span>
           {/each}
         </span>
       </div>

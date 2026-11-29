@@ -9,6 +9,8 @@
 
 > English original. German version: [README.de.md](README.de.md)
 
+> **Paused.** Development of Flint is on hold for an indefinite time, and this repository is archived (read-only): there are no updates, no security fixes and no answers to issues or pull requests. [v0.1.0](https://github.com/SoulInfernoDE/flint/releases/tag/v0.1.0) is the last state. You are welcome to fork it under its license.
+
 **Flint** is a free, open-source Hearthstone companion for [overLay](https://github.com/SoulInfernoDE/overLay). Its features and look follow Firestone, but Flint is an independent clean-room implementation: no code, images or texts are taken from Firestone.
 
 Flint's primary target is the **native Linux client** launched through [hearthstone-linux-gui](https://github.com/DawnMagnet/hearthstone-linux-gui) (no Wine). Wine/Proton and Windows follow, as overLay supports them.
